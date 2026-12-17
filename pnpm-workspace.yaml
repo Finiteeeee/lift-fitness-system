@@ -1,0 +1,12 @@
+allowBuilds:
+  core-js: false
+  core-js-pure: false
+  esbuild: true
+  '@parcel/watcher': true
+  vue-demi: true
+minimumReleaseAgeExclude:
+  - '@dcloudio/uni-cli-shared@3.0.0-alpha-5030320261021002'
+  - '@dcloudio/uni-i18n@3.0.0-alpha-5030320261021002'
+  - '@dcloudio/uni-nvue-styler@3.0.0-alpha-5030320261021002'
+  - '@dcloudio/uni-shared@3.0.0-alpha-5030320261021002'
+  - '@dcloudio/vite-plugin-uni@3.0.0-alpha-5030320261021002'

@@ -1,0 +1,386 @@
+[
+  {
+    "file": "/static/action-images/movements/barbell-bench-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bench-press/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/incline-dumbbell-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/incline-dumbbell-press/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/dumbbell-fly.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/dumbbell-fly/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/barbell-squat.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/squat/frame-3.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/deadlift.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/deadlift/frame-3.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/pull-up.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/pull-up/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/lat-pulldown.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/lat-pulldown/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/seated-row.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/seated-row/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/dumbbell-lateral-raise.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/lateral-raise/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/barbell-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/ez-bar-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/cable-pushdown.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/rope-tricep-pushdown/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/plank.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/plank/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/push-up.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/push-up/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/incline-barbell-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/incline-bench-press/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/machine-chest-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/machine-chest-press/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/pec-deck.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/pec-deck/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/cable-fly.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/cable-fly/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/barbell-row.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/barbell-row/frame-3.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/one-arm-dumbbell-row.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/one-arm-dumbbell-row/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/straight-arm-pulldown.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/straight-arm-pulldown/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/reverse-grip-pulldown.png",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0095-relaxation.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/chest-supported-row.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/chest-supported-row/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/goblet-squat.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/goblet-squat/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/dumbbell-lunge.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/walking-lunge/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/bulgarian-split-squat.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bulgarian-split-squat/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/romanian-deadlift.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/romanian-deadlift/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/leg-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/leg-press/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/leg-extension.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/leg-extension/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/seated-leg-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/seated-leg-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/standing-dumbbell-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/standing-dumbbell-press/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/seated-dumbbell-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/seated-dumbbell-press/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/barbell-overhead-press.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/overhead-press/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/bent-over-reverse-fly.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bent-over-rear-delt-raise/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/face-pull.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/face-pull/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/front-raise.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/front-raise/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/dumbbell-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bicep-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/hammer-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hammer-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/incline-dumbbell-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/incline-dumbbell-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/preacher-curl.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/preacher-curl/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/overhead-dumbbell-extension.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/dumbbell-overhead-tricep-extension/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/overhead-cable-extension.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/overhead-tricep-extension/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/crunch.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/crunch/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/lying-leg-raise.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/lying-leg-raise/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/hanging-knee-raise.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hanging-leg-raise/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/dead-bug.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/dead-bug/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/bird-dog.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bird-dog/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/side-plank.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/side-plank/frame-1.png",
+    "author": "Bryl Lim / Everkinetic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  },
+  {
+    "file": "/static/action-images/movements/mountain-climber.png",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/mountain-climber/frame-1.png",
+    "author": "Bryl Lim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Transparent margins cropped, silhouette centred with balanced padding, scaled, composited on charcoal, palette reduced; Everkinetic originals recolored."
+  }
+]

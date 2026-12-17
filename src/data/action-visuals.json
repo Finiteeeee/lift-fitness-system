@@ -1,0 +1,338 @@
+{
+  "barbell-bench-press": {
+    "frames": [
+      "/static/action-images/movements/barbell-bench-press.png"
+    ],
+    "muscles": "胸大肌、肱三头肌、三角肌前束",
+    "legacyId": 1
+  },
+  "incline-dumbbell-press": {
+    "frames": [
+      "/static/action-images/movements/incline-dumbbell-press.png"
+    ],
+    "muscles": "胸大肌锁骨部、肱三头肌、三角肌前束",
+    "legacyId": 2
+  },
+  "dumbbell-fly": {
+    "frames": [
+      "/static/action-images/movements/dumbbell-fly.png"
+    ],
+    "muscles": "胸大肌、三角肌前束",
+    "legacyId": 3
+  },
+  "barbell-squat": {
+    "frames": [
+      "/static/action-images/movements/barbell-squat.png"
+    ],
+    "muscles": "股四头肌、臀大肌、内收大肌",
+    "legacyId": 4
+  },
+  "deadlift": {
+    "frames": [
+      "/static/action-images/movements/deadlift.png"
+    ],
+    "muscles": "臀大肌、腘绳肌、竖脊肌",
+    "legacyId": 5
+  },
+  "pull-up": {
+    "frames": [
+      "/static/action-images/movements/pull-up.png"
+    ],
+    "muscles": "背阔肌、肱二头肌、斜方肌下束",
+    "legacyId": 6
+  },
+  "lat-pulldown": {
+    "frames": [
+      "/static/action-images/movements/lat-pulldown.png"
+    ],
+    "muscles": "背阔肌、大圆肌、肱二头肌",
+    "legacyId": 7
+  },
+  "seated-row": {
+    "frames": [
+      "/static/action-images/movements/seated-row.png"
+    ],
+    "muscles": "背阔肌、菱形肌、斜方肌中束",
+    "legacyId": 8
+  },
+  "dumbbell-lateral-raise": {
+    "frames": [
+      "/static/action-images/movements/dumbbell-lateral-raise.png"
+    ],
+    "muscles": "三角肌中束、冈上肌",
+    "legacyId": 9
+  },
+  "barbell-curl": {
+    "frames": [
+      "/static/action-images/movements/barbell-curl.png"
+    ],
+    "muscles": "肱二头肌、肱肌",
+    "legacyId": 10
+  },
+  "cable-pushdown": {
+    "frames": [
+      "/static/action-images/movements/cable-pushdown.png"
+    ],
+    "muscles": "肱三头肌",
+    "legacyId": 11
+  },
+  "plank": {
+    "frames": [
+      "/static/action-images/movements/plank.png"
+    ],
+    "muscles": "腹直肌、腹横肌",
+    "legacyId": 12
+  },
+  "push-up": {
+    "frames": [
+      "/static/action-images/movements/push-up.png"
+    ],
+    "muscles": "胸大肌、肱三头肌、三角肌前束",
+    "legacyId": null
+  },
+  "incline-barbell-press": {
+    "frames": [
+      "/static/action-images/movements/incline-barbell-press.png"
+    ],
+    "muscles": "胸大肌锁骨部、肱三头肌、三角肌前束",
+    "legacyId": null
+  },
+  "machine-chest-press": {
+    "frames": [
+      "/static/action-images/movements/machine-chest-press.png"
+    ],
+    "muscles": "胸大肌、肱三头肌",
+    "legacyId": null
+  },
+  "pec-deck": {
+    "frames": [
+      "/static/action-images/movements/pec-deck.png"
+    ],
+    "muscles": "胸大肌、三角肌前束",
+    "legacyId": null
+  },
+  "cable-fly": {
+    "frames": [
+      "/static/action-images/movements/cable-fly.png"
+    ],
+    "muscles": "胸大肌、三角肌前束",
+    "legacyId": null
+  },
+  "barbell-row": {
+    "frames": [
+      "/static/action-images/movements/barbell-row.png"
+    ],
+    "muscles": "背阔肌、菱形肌、斜方肌中束",
+    "legacyId": null
+  },
+  "one-arm-dumbbell-row": {
+    "frames": [
+      "/static/action-images/movements/one-arm-dumbbell-row.png"
+    ],
+    "muscles": "背阔肌、大圆肌、菱形肌",
+    "legacyId": null
+  },
+  "straight-arm-pulldown": {
+    "frames": [
+      "/static/action-images/movements/straight-arm-pulldown.png"
+    ],
+    "muscles": "背阔肌、大圆肌",
+    "legacyId": null
+  },
+  "reverse-grip-pulldown": {
+    "frames": [
+      "/static/action-images/movements/reverse-grip-pulldown.png"
+    ],
+    "muscles": "背阔肌、肱二头肌、大圆肌",
+    "legacyId": null
+  },
+  "chest-supported-row": {
+    "frames": [
+      "/static/action-images/movements/chest-supported-row.png"
+    ],
+    "muscles": "菱形肌、斜方肌中束、背阔肌",
+    "legacyId": null
+  },
+  "goblet-squat": {
+    "frames": [
+      "/static/action-images/movements/goblet-squat.png"
+    ],
+    "muscles": "股四头肌、臀大肌",
+    "legacyId": null
+  },
+  "dumbbell-lunge": {
+    "frames": [
+      "/static/action-images/movements/dumbbell-lunge.png"
+    ],
+    "muscles": "股四头肌、臀大肌、腘绳肌",
+    "legacyId": null
+  },
+  "bulgarian-split-squat": {
+    "frames": [
+      "/static/action-images/movements/bulgarian-split-squat.png"
+    ],
+    "muscles": "股四头肌、臀大肌",
+    "legacyId": null
+  },
+  "romanian-deadlift": {
+    "frames": [
+      "/static/action-images/movements/romanian-deadlift.png"
+    ],
+    "muscles": "腘绳肌、臀大肌、竖脊肌",
+    "legacyId": null
+  },
+  "leg-press": {
+    "frames": [
+      "/static/action-images/movements/leg-press.png"
+    ],
+    "muscles": "股四头肌、臀大肌",
+    "legacyId": null
+  },
+  "leg-extension": {
+    "frames": [
+      "/static/action-images/movements/leg-extension.png"
+    ],
+    "muscles": "股四头肌",
+    "legacyId": null
+  },
+  "seated-leg-curl": {
+    "frames": [
+      "/static/action-images/movements/seated-leg-curl.png"
+    ],
+    "muscles": "腘绳肌",
+    "legacyId": null
+  },
+  "standing-dumbbell-press": {
+    "frames": [
+      "/static/action-images/movements/standing-dumbbell-press.png"
+    ],
+    "muscles": "三角肌前束、三角肌中束、肱三头肌",
+    "legacyId": null
+  },
+  "seated-dumbbell-press": {
+    "frames": [
+      "/static/action-images/movements/seated-dumbbell-press.png"
+    ],
+    "muscles": "三角肌前束、三角肌中束、肱三头肌",
+    "legacyId": null
+  },
+  "barbell-overhead-press": {
+    "frames": [
+      "/static/action-images/movements/barbell-overhead-press.png"
+    ],
+    "muscles": "三角肌前束、三角肌中束、肱三头肌",
+    "legacyId": null
+  },
+  "bent-over-reverse-fly": {
+    "frames": [
+      "/static/action-images/movements/bent-over-reverse-fly.png"
+    ],
+    "muscles": "三角肌后束、菱形肌",
+    "legacyId": null
+  },
+  "face-pull": {
+    "frames": [
+      "/static/action-images/movements/face-pull.png"
+    ],
+    "muscles": "三角肌后束、斜方肌中束、冈下肌",
+    "legacyId": null
+  },
+  "front-raise": {
+    "frames": [
+      "/static/action-images/movements/front-raise.png"
+    ],
+    "muscles": "三角肌前束",
+    "legacyId": null
+  },
+  "dumbbell-curl": {
+    "frames": [
+      "/static/action-images/movements/dumbbell-curl.png"
+    ],
+    "muscles": "肱二头肌、肱肌",
+    "legacyId": null
+  },
+  "hammer-curl": {
+    "frames": [
+      "/static/action-images/movements/hammer-curl.png"
+    ],
+    "muscles": "肱肌、肱桡肌、肱二头肌",
+    "legacyId": null
+  },
+  "incline-dumbbell-curl": {
+    "frames": [
+      "/static/action-images/movements/incline-dumbbell-curl.png"
+    ],
+    "muscles": "肱二头肌、肱肌",
+    "legacyId": null
+  },
+  "preacher-curl": {
+    "frames": [
+      "/static/action-images/movements/preacher-curl.png"
+    ],
+    "muscles": "肱二头肌、肱肌",
+    "legacyId": null
+  },
+  "overhead-dumbbell-extension": {
+    "frames": [
+      "/static/action-images/movements/overhead-dumbbell-extension.png"
+    ],
+    "muscles": "肱三头肌长头",
+    "legacyId": null
+  },
+  "overhead-cable-extension": {
+    "frames": [
+      "/static/action-images/movements/overhead-cable-extension.png"
+    ],
+    "muscles": "肱三头肌长头",
+    "legacyId": null
+  },
+  "crunch": {
+    "frames": [
+      "/static/action-images/movements/crunch.png"
+    ],
+    "muscles": "腹直肌",
+    "legacyId": null
+  },
+  "lying-leg-raise": {
+    "frames": [
+      "/static/action-images/movements/lying-leg-raise.png"
+    ],
+    "muscles": "髂腰肌、腹直肌",
+    "legacyId": null
+  },
+  "hanging-knee-raise": {
+    "frames": [
+      "/static/action-images/movements/hanging-knee-raise.png"
+    ],
+    "muscles": "髂腰肌、腹直肌",
+    "legacyId": null
+  },
+  "dead-bug": {
+    "frames": [
+      "/static/action-images/movements/dead-bug.png"
+    ],
+    "muscles": "腹横肌、腹直肌",
+    "legacyId": null
+  },
+  "bird-dog": {
+    "frames": [
+      "/static/action-images/movements/bird-dog.png"
+    ],
+    "muscles": "竖脊肌、多裂肌、臀大肌",
+    "legacyId": null
+  },
+  "side-plank": {
+    "frames": [
+      "/static/action-images/movements/side-plank.png"
+    ],
+    "muscles": "腹外斜肌、腹内斜肌、臀中肌",
+    "legacyId": null
+  },
+  "mountain-climber": {
+    "frames": [
+      "/static/action-images/movements/mountain-climber.png"
+    ],
+    "muscles": "腹直肌、腹横肌、髂腰肌",
+    "legacyId": null
+  }
+}

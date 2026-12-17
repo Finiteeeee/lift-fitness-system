@@ -1,0 +1,974 @@
+[
+  {
+    "key": "barbell-bench-press",
+    "legacyId": 1,
+    "name": "卧推",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "手臂",
+      "肩"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃",
+      "训练凳"
+    ],
+    "steps": [
+      "仰卧凳面，双脚踩稳，肩胛保持稳定。",
+      "将杠铃控制下放至胸部附近，再沿原路径推起。"
+    ],
+    "tips": "不要弹震胸口；较大负重时请同伴保护。",
+    "demoImageId": 68
+  },
+  {
+    "key": "incline-dumbbell-press",
+    "legacyId": 2,
+    "name": "上斜哑铃卧推",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "肩",
+      "手臂"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "可调训练凳"
+    ],
+    "steps": [
+      "调好上斜凳，背部贴稳，哑铃位于胸部两侧。",
+      "控制下放，再向上推起，避免两只哑铃碰撞。"
+    ],
+    "tips": "避免过度挺腰；凳角过大会增加肩部参与。",
+    "demoImageId": 105
+  },
+  {
+    "key": "dumbbell-fly",
+    "legacyId": 3,
+    "name": "哑铃飞鸟",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "肩"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "训练凳"
+    ],
+    "steps": [
+      "仰卧训练凳，肘部微屈，将哑铃举在胸部上方。",
+      "保持肘角，向两侧缓慢展开，再向中间合拢。"
+    ],
+    "tips": "使用能控制的轻重量；不要为了幅度过度拉伸肩部。",
+    "demoImageId": null
+  },
+  {
+    "key": "barbell-squat",
+    "legacyId": 4,
+    "name": "深蹲",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "核心"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃",
+      "深蹲架"
+    ],
+    "steps": [
+      "在深蹲架内调整杠铃高度，握稳并将躯干收紧。",
+      "髋膝同时屈曲下蹲，再用双脚均匀发力站起。"
+    ],
+    "tips": "膝盖沿脚尖方向移动；设置合适高度的保护杆。",
+    "demoImageId": null
+  },
+  {
+    "key": "deadlift",
+    "legacyId": 5,
+    "name": "硬拉",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "背",
+      "核心"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "高级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃"
+    ],
+    "steps": [
+      "杠铃靠近小腿，屈髋屈膝握杠，保持躯干稳定。",
+      "双脚推地，髋膝一起伸展，站稳后控制杠铃回落。"
+    ],
+    "tips": "不要靠猛拉起杠；不以弓背换取更大的重量。",
+    "demoImageId": null
+  },
+  {
+    "key": "pull-up",
+    "legacyId": 6,
+    "name": "引体向上",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "引体向上杆",
+    "difficulty": "高级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [
+      "引体向上杆"
+    ],
+    "steps": [
+      "正握单杠，收紧躯干，先稳定肩胛。",
+      "向下拉肘带动身体上升，再有控制地下降。"
+    ],
+    "tips": "避免摆荡借力；达不到完整幅度可先选择高位下拉。",
+    "demoImageId": null
+  },
+  {
+    "key": "lat-pulldown",
+    "legacyId": 7,
+    "name": "高位下拉",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "高位下拉器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "高位下拉器械"
+    ],
+    "steps": [
+      "调整腿垫固定下肢，握住拉杆，胸部自然展开。",
+      "将肘部向下拉，使拉杆接近上胸，再控制还原。"
+    ],
+    "tips": "不要拉至颈后；避免大幅后仰借力。",
+    "demoImageId": null
+  },
+  {
+    "key": "seated-row",
+    "legacyId": 8,
+    "name": "坐姿划船",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "坐姿划船器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "坐姿划船器械"
+    ],
+    "steps": [
+      "坐稳并踩住踏板，膝微屈，躯干保持稳定。",
+      "肘部向后带动把手靠近腹部，再缓慢伸臂还原。"
+    ],
+    "tips": "不要用腰部前后甩动；肩部不要耸起。",
+    "demoImageId": 143
+  },
+  {
+    "key": "dumbbell-lateral-raise",
+    "legacyId": 9,
+    "name": "哑铃侧平举",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "站稳，双手持哑铃放在体侧，肘部微屈。",
+      "向侧面抬起手臂至可控范围，停稳后缓慢放下。"
+    ],
+    "tips": "避免耸肩与甩动；不要为了抬高而牺牲控制。",
+    "demoImageId": 177
+  },
+  {
+    "key": "barbell-curl",
+    "legacyId": 10,
+    "name": "杠铃弯举",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "杠铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃"
+    ],
+    "steps": [
+      "双手反握杠铃，肘部靠近躯干，站姿稳定。",
+      "屈肘将杠铃举起，再缓慢放回。"
+    ],
+    "tips": "上臂尽量固定；避免向后仰身借力。",
+    "demoImageId": 19
+  },
+  {
+    "key": "cable-pushdown",
+    "legacyId": 11,
+    "name": "绳索下压",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "绳索器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "绳索器械"
+    ],
+    "steps": [
+      "站在高位滑轮前，握住把手，肘部靠近体侧。",
+      "伸肘向下推至可控位置，再缓慢屈肘还原。"
+    ],
+    "tips": "保持肩部稳定；不要用全身重量压把手。",
+    "demoImageId": null
+  },
+  {
+    "key": "plank",
+    "legacyId": 12,
+    "name": "平板支撑",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [],
+    "equipment": "无器械",
+    "difficulty": "初级",
+    "recordMode": "DURATION",
+    "requiredEquipment": [],
+    "steps": [
+      "前臂支撑地面，肘部位于肩部下方，双脚向后伸展。",
+      "收紧腹部和臀部，保持躯干稳定并自然呼吸。"
+    ],
+    "tips": "避免塌腰与憋气；姿势无法保持时结束本组。",
+    "demoImageId": null
+  },
+  {
+    "key": "push-up",
+    "legacyId": null,
+    "name": "俯卧撑",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "手臂",
+      "肩"
+    ],
+    "equipment": "无器械",
+    "difficulty": "初级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [],
+    "steps": [
+      "双手撑地，身体从头至脚保持稳定。",
+      "屈肘控制胸部靠近地面，再推地还原。"
+    ],
+    "tips": "不要塌腰；难度过高可先用较高的稳定支撑面。",
+    "demoImageId": null
+  },
+  {
+    "key": "incline-barbell-press",
+    "legacyId": null,
+    "name": "上斜杠铃卧推",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "肩",
+      "手臂"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃",
+      "可调训练凳"
+    ],
+    "steps": [
+      "调好上斜凳，在保护架内握稳杠铃。",
+      "控制杠铃下放至上胸附近，再向上推起。"
+    ],
+    "tips": "避免凳角过陡；较大负重请同伴保护。",
+    "demoImageId": 129
+  },
+  {
+    "key": "machine-chest-press",
+    "legacyId": null,
+    "name": "坐姿推胸",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "手臂",
+      "肩"
+    ],
+    "equipment": "推胸器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "推胸器械"
+    ],
+    "steps": [
+      "调整座椅，使把手位于胸部附近，背部贴稳靠垫。",
+      "双手向前推起，再控制把手还原。"
+    ],
+    "tips": "不要耸肩；先按器械标识调整起始位置。",
+    "demoImageId": null
+  },
+  {
+    "key": "pec-deck",
+    "legacyId": null,
+    "name": "蝴蝶机夹胸",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [],
+    "equipment": "蝴蝶机",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "蝴蝶机"
+    ],
+    "steps": [
+      "调整座椅与手柄位置，背部贴稳靠垫。",
+      "用胸部发力向前合拢，再控制展开。"
+    ],
+    "tips": "避免过度后拉肩部；不要用手臂甩动配重。",
+    "demoImageId": 111
+  },
+  {
+    "key": "cable-fly",
+    "legacyId": null,
+    "name": "绳索夹胸",
+    "targetMuscle": "胸",
+    "secondaryMuscles": [
+      "肩"
+    ],
+    "equipment": "绳索器械",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "绳索器械"
+    ],
+    "steps": [
+      "双手握两侧滑轮把手，前后站稳，肘部微屈。",
+      "保持肘角，将双臂向胸前合拢，再缓慢还原。"
+    ],
+    "tips": "滑轮位置保持左右一致；不要靠扭转身体借力。",
+    "demoImageId": 127
+  },
+  {
+    "key": "barbell-row",
+    "legacyId": null,
+    "name": "杠铃划船",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃"
+    ],
+    "steps": [
+      "屈髋俯身握杠，膝微屈，背部保持稳定。",
+      "将杠铃拉向腹部附近，再控制放下。"
+    ],
+    "tips": "固定躯干角度；不要猛抬上身借力。",
+    "demoImageId": 84
+  },
+  {
+    "key": "one-arm-dumbbell-row",
+    "legacyId": null,
+    "name": "单臂哑铃划船",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "训练凳"
+    ],
+    "steps": [
+      "一手撑稳训练凳，另一手持哑铃自然下垂。",
+      "肘部向后拉，再控制哑铃下降，完成后换侧。"
+    ],
+    "tips": "躯干不要明显扭转；左右侧使用可控制的幅度。",
+    "demoImageId": null
+  },
+  {
+    "key": "straight-arm-pulldown",
+    "legacyId": null,
+    "name": "直臂下拉",
+    "targetMuscle": "背",
+    "secondaryMuscles": [],
+    "equipment": "绳索器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "绳索器械"
+    ],
+    "steps": [
+      "面对高位滑轮，握住把手，肘部略弯。",
+      "保持肘角，将把手下拉至大腿附近，再控制还原。"
+    ],
+    "tips": "不要把动作做成屈肘下压；腰背保持稳定。",
+    "demoImageId": null
+  },
+  {
+    "key": "reverse-grip-pulldown",
+    "legacyId": null,
+    "name": "反手高位下拉",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "高位下拉器械",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "高位下拉器械"
+    ],
+    "steps": [
+      "反握拉杆，坐稳并调整腿垫。",
+      "肘部向下后方拉动，拉杆接近上胸后缓慢还原。"
+    ],
+    "tips": "手腕保持自然；不要后仰甩动配重。",
+    "demoImageId": null
+  },
+  {
+    "key": "chest-supported-row",
+    "legacyId": null,
+    "name": "胸托哑铃划船",
+    "targetMuscle": "背",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "可调训练凳"
+    ],
+    "steps": [
+      "胸部贴在上斜凳面，双脚踩稳，双手持哑铃。",
+      "肘部向后拉起，再控制下降。"
+    ],
+    "tips": "胸部保持接触凳面；不要耸肩代偿。",
+    "demoImageId": null
+  },
+  {
+    "key": "goblet-squat",
+    "legacyId": null,
+    "name": "高脚杯深蹲",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "核心"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "双手将一只哑铃抱在胸前，双脚站稳。",
+      "屈髋屈膝下蹲，再推地站起。"
+    ],
+    "tips": "保持躯干稳定；只下蹲到能控制的深度。",
+    "demoImageId": null
+  },
+  {
+    "key": "dumbbell-lunge",
+    "legacyId": null,
+    "name": "哑铃弓步蹲",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "核心"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "双手持哑铃垂于体侧，向前迈出一步。",
+      "双膝屈曲降低身体，再以前脚推地还原并换侧。"
+    ],
+    "tips": "前膝沿脚尖方向；步幅以能保持平衡为准。",
+    "demoImageId": 121
+  },
+  {
+    "key": "bulgarian-split-squat",
+    "legacyId": null,
+    "name": "保加利亚分腿蹲",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "核心"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "训练凳"
+    ],
+    "steps": [
+      "后脚放在稳定凳面，前脚踩稳，双手持哑铃。",
+      "屈前腿缓慢下蹲，再由前脚推地起身，完成后换侧。"
+    ],
+    "tips": "先确认凳子不会滑动；不要用后脚蹬起身体。",
+    "demoImageId": null
+  },
+  {
+    "key": "romanian-deadlift",
+    "legacyId": null,
+    "name": "罗马尼亚硬拉",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [
+      "背",
+      "核心"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃"
+    ],
+    "steps": [
+      "站姿持杠，膝微屈，保持躯干稳定。",
+      "臀部向后移，杠铃贴近腿部下降，再伸髋站起。"
+    ],
+    "tips": "以屈髋为主；不要为追求触地而弓背。",
+    "demoImageId": null
+  },
+  {
+    "key": "leg-press",
+    "legacyId": null,
+    "name": "腿举",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [],
+    "equipment": "腿举机",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "腿举机"
+    ],
+    "steps": [
+      "调好座椅与安全挡位，双脚踩稳踏板。",
+      "屈膝控制踏板靠近，再均匀推起。"
+    ],
+    "tips": "腰背保持贴垫；不要把膝盖猛地顶直。",
+    "demoImageId": null
+  },
+  {
+    "key": "leg-extension",
+    "legacyId": null,
+    "name": "腿屈伸",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [],
+    "equipment": "腿屈伸器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "腿屈伸器械"
+    ],
+    "steps": [
+      "调整座椅与滚垫，使膝关节对准器械转轴。",
+      "伸膝抬起滚垫，再缓慢放回。"
+    ],
+    "tips": "先调好起始位置；避免甩腿冲击配重。",
+    "demoImageId": null
+  },
+  {
+    "key": "seated-leg-curl",
+    "legacyId": null,
+    "name": "坐姿腿弯举",
+    "targetMuscle": "腿",
+    "secondaryMuscles": [],
+    "equipment": "腿弯举器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "腿弯举器械"
+    ],
+    "steps": [
+      "坐稳并固定大腿，调整脚踝附近的滚垫。",
+      "屈膝将滚垫向下后方拉，再控制还原。"
+    ],
+    "tips": "保持臀部贴稳座位；不要用躯干摇摆借力。",
+    "demoImageId": 181
+  },
+  {
+    "key": "standing-dumbbell-press",
+    "legacyId": null,
+    "name": "站姿哑铃推举",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [
+      "手臂",
+      "核心"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "双脚站稳，将哑铃举至肩部两侧。",
+      "收紧躯干向上推起，再缓慢下降。"
+    ],
+    "tips": "不要过度挺腰；使用能保持平衡的重量。",
+    "demoImageId": null
+  },
+  {
+    "key": "seated-dumbbell-press",
+    "legacyId": null,
+    "name": "坐姿哑铃推举",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "可调训练凳"
+    ],
+    "steps": [
+      "坐稳并贴住靠背，哑铃位于肩部两侧。",
+      "向上推起，再控制下放至起始位置。"
+    ],
+    "tips": "避免耸肩；凳背稳定后再开始。",
+    "demoImageId": 173
+  },
+  {
+    "key": "barbell-overhead-press",
+    "legacyId": null,
+    "name": "杠铃推举",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [
+      "手臂",
+      "核心"
+    ],
+    "equipment": "杠铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃"
+    ],
+    "steps": [
+      "正握杠铃置于肩前，收紧腹部，双脚站稳。",
+      "向上推起杠铃，再控制回到肩前。"
+    ],
+    "tips": "不要用腰部过度后仰代偿；先用轻重量练习路径。",
+    "demoImageId": null
+  },
+  {
+    "key": "bent-over-reverse-fly",
+    "legacyId": null,
+    "name": "哑铃俯身飞鸟",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [
+      "背"
+    ],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "屈髋俯身，膝微屈，双手持哑铃自然下垂。",
+      "肘微屈向两侧展开，再缓慢放下。"
+    ],
+    "tips": "保持颈部自然；不要甩动手臂或耸肩。",
+    "demoImageId": null
+  },
+  {
+    "key": "face-pull",
+    "legacyId": null,
+    "name": "绳索面拉",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [
+      "背"
+    ],
+    "equipment": "绳索器械",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "绳索器械"
+    ],
+    "steps": [
+      "将滑轮调至接近面部高度，双手握绳，站稳。",
+      "肘部向外后方带动绳索靠近面部，再控制还原。"
+    ],
+    "tips": "以轻重量控制轨迹；不要用后仰代替拉动。",
+    "demoImageId": null
+  },
+  {
+    "key": "front-raise",
+    "legacyId": null,
+    "name": "哑铃前平举",
+    "targetMuscle": "肩",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "站稳，双手持哑铃放在大腿前方。",
+      "向前抬至可控范围，再缓慢放下。"
+    ],
+    "tips": "不要耸肩或甩腰；手腕保持自然。",
+    "demoImageId": null
+  },
+  {
+    "key": "dumbbell-curl",
+    "legacyId": null,
+    "name": "哑铃弯举",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "双手持哑铃垂于体侧，肘部靠近躯干。",
+      "屈肘举起哑铃，再控制下降。"
+    ],
+    "tips": "不要甩动上臂；左右手都保持控制。",
+    "demoImageId": 23
+  },
+  {
+    "key": "hammer-curl",
+    "legacyId": null,
+    "name": "锤式弯举",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "站稳，掌心相对握住哑铃。",
+      "保持掌心方向不变，屈肘举起，再缓慢放下。"
+    ],
+    "tips": "避免耸肩；不要靠腰部摆动借力。",
+    "demoImageId": 47
+  },
+  {
+    "key": "incline-dumbbell-curl",
+    "legacyId": null,
+    "name": "上斜哑铃弯举",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃",
+      "可调训练凳"
+    ],
+    "steps": [
+      "坐在上斜凳上，背部贴稳，手臂自然下垂。",
+      "保持上臂位置，屈肘举起哑铃，再控制下降。"
+    ],
+    "tips": "不要过度后伸肩部；使用能稳定控制的重量。",
+    "demoImageId": null
+  },
+  {
+    "key": "preacher-curl",
+    "legacyId": null,
+    "name": "牧师凳弯举",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "杠铃",
+    "difficulty": "初级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "杠铃",
+      "牧师凳"
+    ],
+    "steps": [
+      "坐稳，将上臂贴住牧师凳垫面，反握杠铃。",
+      "屈肘举起，再控制下降。"
+    ],
+    "tips": "下放时不要猛地伸直肘部；上臂保持贴垫。",
+    "demoImageId": 93
+  },
+  {
+    "key": "overhead-dumbbell-extension",
+    "legacyId": null,
+    "name": "哑铃颈后臂屈伸",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "哑铃",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "哑铃"
+    ],
+    "steps": [
+      "双手握稳一只哑铃举至头顶，躯干稳定。",
+      "屈肘将哑铃控制下放，再伸肘还原。"
+    ],
+    "tips": "不要挺腰代偿；先确认哑铃握持牢固。",
+    "demoImageId": null
+  },
+  {
+    "key": "overhead-cable-extension",
+    "legacyId": null,
+    "name": "绳索过顶臂屈伸",
+    "targetMuscle": "手臂",
+    "secondaryMuscles": [],
+    "equipment": "绳索器械",
+    "difficulty": "中级",
+    "recordMode": "WEIGHT_REPS",
+    "requiredEquipment": [
+      "绳索器械"
+    ],
+    "steps": [
+      "背对滑轮，双手握绳置于头部上方，前后站稳。",
+      "保持上臂位置，伸肘推起，再缓慢还原。"
+    ],
+    "tips": "保持腹部收紧；不要通过大幅移动肩部完成动作。",
+    "demoImageId": null
+  },
+  {
+    "key": "crunch",
+    "legacyId": null,
+    "name": "卷腹",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [],
+    "equipment": "无器械",
+    "difficulty": "初级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [],
+    "steps": [
+      "仰卧屈膝，双脚踩地，双手轻放胸前或耳侧。",
+      "腹部收紧使肩胛略离地，再缓慢还原。"
+    ],
+    "tips": "不要用手拉头颈；不必把整个上身坐起。",
+    "demoImageId": null
+  },
+  {
+    "key": "lying-leg-raise",
+    "legacyId": null,
+    "name": "仰卧举腿",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [],
+    "equipment": "无器械",
+    "difficulty": "中级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [],
+    "steps": [
+      "仰卧并稳定躯干，双腿伸展或适度屈膝。",
+      "抬起双腿，再在腰部不拱起的范围内缓慢下放。"
+    ],
+    "tips": "下背部无法稳定时减小幅度；不要甩腿。",
+    "demoImageId": 139
+  },
+  {
+    "key": "hanging-knee-raise",
+    "legacyId": null,
+    "name": "悬垂举腿",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [
+      "手臂"
+    ],
+    "equipment": "引体向上杆",
+    "difficulty": "高级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [
+      "引体向上杆"
+    ],
+    "steps": [
+      "握稳单杠，肩部保持稳定，身体静止。",
+      "收紧腹部抬起双腿或屈膝，再控制放下。"
+    ],
+    "tips": "不要摆荡借力；握力不足时先选择地面动作。",
+    "demoImageId": null
+  },
+  {
+    "key": "dead-bug",
+    "legacyId": null,
+    "name": "死虫式",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [],
+    "equipment": "无器械",
+    "difficulty": "初级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [],
+    "steps": [
+      "仰卧，髋膝抬起屈曲，双手朝向上方。",
+      "对侧手脚缓慢伸展并还原，再换侧。"
+    ],
+    "tips": "保持腰背稳定；动作过程中自然呼吸。",
+    "demoImageId": null
+  },
+  {
+    "key": "bird-dog",
+    "legacyId": null,
+    "name": "鸟狗式",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [
+      "背"
+    ],
+    "equipment": "无器械",
+    "difficulty": "初级",
+    "recordMode": "REPS_ONLY",
+    "requiredEquipment": [],
+    "steps": [
+      "四点支撑，双手在肩下，双膝在髋下。",
+      "缓慢伸出对侧手脚，停稳后还原并换侧。"
+    ],
+    "tips": "骨盆不要明显转动；不要为了抬高肢体而塌腰。",
+    "demoImageId": null
+  },
+  {
+    "key": "side-plank",
+    "legacyId": null,
+    "name": "侧平板支撑",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [],
+    "equipment": "无器械",
+    "difficulty": "中级",
+    "recordMode": "DURATION",
+    "requiredEquipment": [],
+    "steps": [
+      "侧卧以前臂支撑，肘部位于肩下，双脚稳放。",
+      "抬起髋部维持躯干稳定，完成后换侧。"
+    ],
+    "tips": "避免肩部塌陷；无法稳定时先屈膝降低难度。",
+    "demoImageId": null
+  },
+  {
+    "key": "mountain-climber",
+    "legacyId": null,
+    "name": "登山跑",
+    "targetMuscle": "核心",
+    "secondaryMuscles": [
+      "肩"
+    ],
+    "equipment": "无器械",
+    "difficulty": "中级",
+    "recordMode": "DURATION",
+    "requiredEquipment": [],
+    "steps": [
+      "双手撑地进入稳定的高位支撑姿势。",
+      "交替将膝盖带向胸前，保持躯干尽量稳定。"
+    ],
+    "tips": "先控制节奏再加速；不要让腰部明显塌陷。",
+    "demoImageId": null
+  }
+]

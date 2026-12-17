@@ -1,0 +1,29 @@
+/* Approved 185117d palette. Values live here; components consume semantic tokens. */
+@mixin theme {
+  --color-ground: #0d0d12;
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-hover: rgba(255, 255, 255, 0.08);
+  --color-edge: rgba(255, 255, 255, 0.1);
+  --color-text: #f5f5f7;
+  --color-muted: #a1a1aa;
+  --color-accent: #ccff00;
+  --color-accent-wash: rgba(204, 255, 0, 0.1);
+  --color-accent-edge: rgba(204, 255, 0, 0.24);
+  --color-field: rgba(8, 8, 12, 0.5);
+  --radius-card: 24px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.12);
+  --shadow-navigation: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 20px 40px rgba(0, 0, 0, 0.5);
+  --motion-fast: 0.18s ease;
+  --motion-page: 0.28s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+page {
+  @include theme;
+}
+/* #ifdef H5 */
+:root {
+  @include theme;
+}
+/* #endif */

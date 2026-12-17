@@ -1,0 +1,41 @@
+{
+  "name": "Lift",
+  "appid": "__UNI__FITNESS",
+  "description": "基于 UniApp 的健身个性化服务管理系统",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "Lift"
+  },
+  "vueVersion": "3",
+  "mp-weixin": {
+    "appid": "wx0000000000000000",
+    "mergeVirtualHostAttributes": true,
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "app-plus": {
+    "usingComponents": true,
+    "compilerVersion": 3,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    },
+    "modules": {},
+    "distribute": {
+      "android": {
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+          "<uses-permission android:name=\"android.permission.VIBRATE\"/>"
+        ]
+      }
+    }
+  }
+}

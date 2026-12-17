@@ -1,0 +1,199 @@
+// Older Android system WebViews parse gap but do not apply it to flex containers.
+// Compile only into App, and scope to Android so H5, WeChat and iOS keep their layout.
+@mixin row-space($space) {
+  gap: 0;
+  > * + * {
+    margin-left: $space;
+  }
+}
+@mixin column-space($space) {
+  gap: 0;
+  > * + * {
+    margin-top: $space;
+  }
+}
+.app-page.app-page--android {
+  .page-title,
+  .nickname,
+  .action-name,
+  .plan-name,
+  .push-name,
+  .status-copy {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+  .page-header,
+  .heading-copy,
+  .intro {
+    @include column-space(6px);
+  }
+  .page-header > .add-button {
+    margin-top: 0;
+  }
+  .primary-button {
+    @include row-space(12px);
+  }
+  .app-tabbar__item {
+    @include column-space(2px);
+  }
+  .app-tabbar__icon {
+    flex-shrink: 0;
+  }
+  .topline {
+    gap: 0;
+    min-height: 38px;
+    height: auto;
+  }
+  .brand-name {
+    margin-left: 9px;
+  }
+  .day-label {
+    flex-shrink: 0;
+  }
+  .session-strip {
+    gap: 0;
+  }
+  .strip-rule {
+    flex-shrink: 0;
+    margin: 0 15px;
+  }
+  .session-strip > view:not(.strip-rule):not(.strip-status) {
+    @include row-space(6px);
+  }
+  .strip-status {
+    @include row-space(7px);
+  }
+  .exercise-list,
+  .action-list,
+  .plan-list {
+    @include column-space(12px);
+  }
+  .exercise-info {
+    @include column-space(4px);
+  }
+  .last-record {
+    @include row-space(6px);
+  }
+  .empty-state {
+    gap: 0;
+    padding: 20px;
+  }
+  .empty-icon {
+    margin-right: 16px;
+  }
+  .empty-copy {
+    @include column-space(8px);
+  }
+  .warmup {
+    @include row-space(10px);
+  }
+  .warmup-icon {
+    flex-shrink: 0;
+  }
+  .plan-card {
+    @include row-space(12px);
+  }
+  .plan-arrow {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  // Avoid font-dependent glyph metrics; reuse the packaged navigation artwork.
+  .plan-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    font-size: 0;
+  }
+  .plan-mark::before {
+    content: '';
+    display: block;
+    width: 24px;
+    height: 24px;
+    background: url('/static/icons/plan-accent.png') center / contain no-repeat;
+  }
+  .search-box {
+    @include row-space(11px);
+  }
+  .filter-row {
+    gap: 0;
+    margin-top: 10px;
+  }
+  .filter {
+    margin: 8px 8px 0 0;
+  }
+  &.action-page .action-card,
+  &.select-page .action-card {
+    @include row-space(12px);
+  }
+  .action-title {
+    flex-wrap: wrap;
+    @include row-space(8px);
+  }
+  .action-info {
+    @include column-space(2px);
+  }
+  .action-top {
+    @include row-space(12px);
+  }
+  .control-row {
+    gap: 0;
+    margin-top: 10px;
+  }
+  .control-group {
+    margin-top: 8px;
+    @include column-space(8px);
+  }
+  .stepper {
+    @include row-space(10px);
+  }
+  .profile-top {
+    @include row-space(13px);
+  }
+  .profile-copy {
+    @include column-space(6px);
+  }
+  .profile-stats > view:not(.stat-divider) {
+    @include column-space(5px);
+  }
+  .status-card {
+    @include row-space(12px);
+  }
+  .status-copy {
+    min-width: 0;
+    @include column-space(5px);
+  }
+  .trend-columns {
+    @include row-space(5px);
+  }
+  .trend-column {
+    @include column-space(8px);
+  }
+  .action-complete,
+  .complete-button {
+    gap: 0;
+  }
+  .inbox-tools,
+  .push-meta,
+  .push-action,
+  .decision-actions {
+    @include row-space(12px);
+  }
+  .push-list {
+    @include column-space(18px);
+  }
+  .inbox-message {
+    @include column-space(14px);
+  }
+  @media (max-width: 360px) {
+    .strip-rule {
+      margin: 0 10px;
+    }
+    .strip-status {
+      gap: 0;
+    }
+    .strip-status > text {
+      margin-left: 4px;
+    }
+  }
+}

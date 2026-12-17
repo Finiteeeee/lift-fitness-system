@@ -1,0 +1,137 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "今日训练",
+        "navigationStyle": "custom",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/plan/index",
+      "style": {
+        "navigationBarTitleText": "训练计划",
+        "navigationStyle": "custom",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/plan/select",
+      "style": {
+        "navigationBarTitleText": "挑选动作",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/plan/edit",
+      "style": {
+        "navigationBarTitleText": "编辑计划",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/workout/index",
+      "style": {
+        "navigationBarTitleText": "训练中",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/action/index",
+      "style": {
+        "navigationBarTitleText": "动作库",
+        "navigationStyle": "custom",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/action/detail",
+      "style": {
+        "navigationBarTitleText": "动作详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/push/index",
+      "style": {
+        "navigationBarTitleText": "教练消息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "训练画像",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/history/index",
+      "style": {
+        "navigationBarTitleText": "训练历史",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/history/detail",
+      "style": {
+        "navigationBarTitleText": "训练详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/body/index",
+      "style": {
+        "navigationBarTitleText": "身体数据",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/performance/index",
+      "style": {
+        "navigationBarTitleText": "动作成绩",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/lab/navigation",
+      "style": {
+        "navigationBarTitleText": "转场预览",
+        "navigationStyle": "custom",
+        "disableScroll": true
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#0D0D12",
+    "backgroundColor": "#0D0D12",
+    "app-plus": {
+      "background": "#0D0D12",
+      "animationType": "none",
+      "animationDuration": 0
+    }
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+    }
+  }
+}

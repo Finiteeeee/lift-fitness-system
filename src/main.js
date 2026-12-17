@@ -1,0 +1,12 @@
+import { createSSRApp } from 'vue'
+import { createPinia } from 'pinia'
+import App from './App.vue'
+import { useUserStore } from './store/user'
+
+export function createApp() {
+  const app = createSSRApp(App)
+  const pinia = createPinia()
+  app.use(pinia)
+  uni.$on('auth:expired', () => useUserStore(pinia).clearProfile())
+  return { app }
+}

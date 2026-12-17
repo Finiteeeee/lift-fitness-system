@@ -1,0 +1,162 @@
+[
+  {
+    "key": "barbell-bench-press",
+    "file": "/static/action-images/demos/barbell-bench-press.jpg",
+    "source": "https://wger.de/media/exercise-images/192/Bench-press-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/68/"
+  },
+  {
+    "key": "incline-dumbbell-press",
+    "file": "/static/action-images/demos/incline-dumbbell-press.jpg",
+    "source": "https://wger.de/media/exercise-images/16/Incline-press-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/105/"
+  },
+  {
+    "key": "seated-row",
+    "file": "/static/action-images/demos/seated-row.jpg",
+    "source": "https://wger.de/media/exercise-images/143/Cable-seated-rows-2.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/143/"
+  },
+  {
+    "key": "dumbbell-lateral-raise",
+    "file": "/static/action-images/demos/dumbbell-lateral-raise.jpg",
+    "source": "https://wger.de/media/exercise-images/148/lateral-dumbbell-raises-large-2.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/177/"
+  },
+  {
+    "key": "barbell-curl",
+    "file": "/static/action-images/demos/barbell-curl.jpg",
+    "source": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/19/"
+  },
+  {
+    "key": "incline-barbell-press",
+    "file": "/static/action-images/demos/incline-barbell-press.jpg",
+    "source": "https://wger.de/media/exercise-images/41/Incline-bench-press-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/129/"
+  },
+  {
+    "key": "pec-deck",
+    "file": "/static/action-images/demos/pec-deck.jpg",
+    "source": "https://wger.de/media/exercise-images/98/Butterfly-machine-2.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/111/"
+  },
+  {
+    "key": "cable-fly",
+    "file": "/static/action-images/demos/cable-fly.jpg",
+    "source": "https://wger.de/media/exercise-images/71/Cable-crossover-2.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/127/"
+  },
+  {
+    "key": "barbell-row",
+    "file": "/static/action-images/demos/barbell-row.jpg",
+    "source": "https://wger.de/media/exercise-images/109/Barbell-rear-delt-row-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/84/"
+  },
+  {
+    "key": "dumbbell-lunge",
+    "file": "/static/action-images/demos/dumbbell-lunge.jpg",
+    "source": "https://wger.de/media/exercise-images/113/Walking-lunges-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/121/"
+  },
+  {
+    "key": "seated-leg-curl",
+    "file": "/static/action-images/demos/seated-leg-curl.jpg",
+    "source": "https://wger.de/media/exercise-images/117/seated-leg-curl-large-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/181/"
+  },
+  {
+    "key": "seated-dumbbell-press",
+    "file": "/static/action-images/demos/seated-dumbbell-press.jpg",
+    "source": "https://wger.de/media/exercise-images/123/dumbbell-shoulder-press-large-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/173/"
+  },
+  {
+    "key": "dumbbell-curl",
+    "file": "/static/action-images/demos/dumbbell-curl.jpg",
+    "source": "https://wger.de/media/exercise-images/81/Biceps-curl-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/23/"
+  },
+  {
+    "key": "hammer-curl",
+    "file": "/static/action-images/demos/hammer-curl.jpg",
+    "source": "https://wger.de/media/exercise-images/86/Bicep-hammer-curl-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/47/"
+  },
+  {
+    "key": "preacher-curl",
+    "file": "/static/action-images/demos/preacher-curl.jpg",
+    "source": "https://wger.de/media/exercise-images/193/Preacher-curl-3-1.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/93/"
+  },
+  {
+    "key": "lying-leg-raise",
+    "file": "/static/action-images/demos/lying-leg-raise.jpg",
+    "source": "https://wger.de/media/exercise-images/125/Leg-raises-2.png",
+    "author": "Everkinetic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Flattened transparency on white, resized and converted to JPEG",
+    "sourceRecord": "https://wger.de/api/v2/exerciseimage/139/"
+  }
+]

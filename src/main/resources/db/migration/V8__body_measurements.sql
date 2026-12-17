@@ -1,0 +1,12 @@
+CREATE TABLE body_measurement (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ user_id BIGINT UNSIGNED NOT NULL,
+ measured_on DATE NOT NULL,
+ weight DECIMAL(5,2) NOT NULL,
+ body_fat DECIMAL(4,2) NULL,
+ waist DECIMAL(5,2) NULL,
+ version INT NOT NULL DEFAULT 1,
+ updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+ UNIQUE KEY uk_body_user_date (user_id, measured_on),
+ CONSTRAINT fk_body_user FOREIGN KEY (user_id) REFERENCES `user`(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

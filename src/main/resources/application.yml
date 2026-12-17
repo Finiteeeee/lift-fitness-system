@@ -1,0 +1,35 @@
+spring:
+  config:
+    import: optional:file:.env.backend.properties
+  application:
+    name: fitness-backend
+  datasource:
+    url: ${DB_URL:jdbc:mysql://127.0.0.1:3306/fitness_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false}
+    username: root
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  sql:
+    init:
+      mode: never
+  flyway:
+    baseline-on-migrate: ${FLYWAY_BASELINE_ON_MIGRATE:false}
+    baseline-version: 1
+    clean-disabled: true
+
+server:
+  port: ${SERVER_PORT:8080}
+
+auth:
+  jwt-secret: ${JWT_SECRET}
+  issuer: lift
+  ttl-seconds: 7200
+  cors-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:5180,http://127.0.0.1:5180,http://localhost:5178,http://localhost:5182,http://127.0.0.1:5182}
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.fitness.entity
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
